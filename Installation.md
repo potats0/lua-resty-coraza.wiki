@@ -14,3 +14,6 @@ sudo make install
 ```
 
 libcoraza.so will be installed at `/usr/local/lib`
+
+# Configuration
+1. 
